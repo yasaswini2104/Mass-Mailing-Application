@@ -1,7 +1,7 @@
 Mass Mailing System - Backend API
 This repository contains the backend API for a robust, scalable, and secure Mass Mailing System. The API is built with Python and Flask, following industry-standard practices for security, performance, and maintainability.
 
-Project Status (as of August 8, 2025): The backend API is complete and fully functional. All core features, from user authentication to asynchronous email sending, have been implemented and hardened. The project is now ready for the development of the frontend client application.
+Project Status : The backend API is complete and fully functional. All core features, from user authentication to asynchronous email sending, have been implemented and hardened. The project is now ready for the development of the frontend client application.
 
 Features Implemented
 The backend provides a comprehensive set of features through a secure REST API:
